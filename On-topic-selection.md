@@ -35,6 +35,9 @@ Several topics were suggested by group members within the group chat, with justi
 
 A poll was made and posted in the group chat and respective Discussion Forum open for four days, made with [Tally](https://tally.so).
 
+# Results
 Perhaps due to misclicks, a total of 16 responses were tallied instead of the expected 13.
 
 ![](https://i.imgur.com/hxREhbf.png)
+
+With the topic chosen, Prof. Kat Joy Abriol-Santos was informed of the group's choice on 22 November. The topic was approved 25 November.
