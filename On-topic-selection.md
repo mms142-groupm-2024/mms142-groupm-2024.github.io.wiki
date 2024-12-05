@@ -40,4 +40,4 @@ Perhaps due to misclicks, a total of 16 responses were tallied instead of the ex
 
 ![](https://i.imgur.com/hxREhbf.png)
 
-With the topic chosen, Prof. Kat Joy Abriol-Santos was informed of the group's choice on 22 November. The topic was approved 25 November.
+With the topic chosen, Prof. Kat Joy Abriol-Santos was informed of the group's choice on **22 November**. The topic was approved **25 November**.
