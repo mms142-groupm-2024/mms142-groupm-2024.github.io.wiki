@@ -19,6 +19,7 @@ al-folio came equipped with several files in `_pages` and `_posts`, as well as s
 * Prettier code workflow raising an error every commit. Due to this workflow being part of the main template, the coding team decided not to disable the workflow and effectively ignored every error it raised, seeing as the errors raised did not result in any pages failing..
 * Due to using `pages` instead of `posts`, publish dates cannot be added to the Markdown pages of the main articles. Adding them results in a 404 error.
   * Removing `<h3>Affiliations</h3>` and `<h3>Published</h3>` from <div class="authors-affiliations grid"> in `template.v2.js` results in deployment error.
+
 * Certain BibTex entries had problems due to formatting issues. This was remedied by using [Zotero](https://www.zotero.org/) and exporting citations as BibTex files en masse.
 * Outdated versions of Jekyll, Bundler, and Ruby have resulted in early deployment errors. The solution found was to retrace the installation steps and updating each.
 `To be updated with any other noted issues found.`
