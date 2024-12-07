@@ -15,4 +15,11 @@ This was made as a go-between for the Content and Coding teams to know how many 
 Several errors were raised in the automated workflows attached to this version of al-folio, including but not limited to Prettier code errors, broken links (when pages were deleted in properly customizing the template), and deployment errors in the initial tests due to differences in usernames (hence SJ Rambano's change in username tallied in the tables).
 
 al-folio came equipped with several files in `_pages` and `_posts`, as well as sample BibTex citations within `_bibliography/papers.bib`. Any errors within the automated workflows came from deleting and moving some of these files, as well as any changes made to `dropdown.md` and `profiles.md`.
+### Issues encountered
+* Prettier code workflow raising an error every commit. Due to this workflow being part of the main template, the coding team decided not to disable the workflow and effectively ignored every error it raised, seeing as the errors raised did not result in any pages failing..
+* Due to using `pages` instead of `posts`, publish dates cannot be added to the Markdown pages of the main articles. Adding them results in a 404 error.
+* Certain BibTex entries had problems due to formatting issues. This was remedied by using [Zotero](https://www.zotero.org/) and exporting citations as BibTex files en masse.
+* Outdated versions of Jekyll, Bundler, and Ruby have resulted in early deployment errors. The solution found was to retrace the installation steps and updating each.
+
+
 `To be updated with any other noted issues found.`
