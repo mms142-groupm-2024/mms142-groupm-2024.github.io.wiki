@@ -31,4 +31,12 @@ Report topic suggestions were made
 <td>28 November</td>
 <td>Official site deployment success</td>
 </tr>
+<tr>
+<td>6 December</td>
+<td>First article (History of traditional publishing) page deployed</td>
+</tr>
+<tr>
+<td>7 December</td>
+<td>Second article (Digital publishing) page deployed</td>
+</tr>
 </table>
