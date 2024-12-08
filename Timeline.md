@@ -39,4 +39,8 @@ Report topic suggestions were made
 <td>7 December</td>
 <td>Second article (Digital publishing) page deployed</td>
 </tr>
+<tr>
+<td>8 December</td>
+<td>Third article (State of the market) page deployed</td>
+</tr>
 </table>
